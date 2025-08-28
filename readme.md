@@ -1,3 +1,11 @@
+# Workflow per aggiornare i dati facilmente
+
+1. Eseguire il codice di Rebuglio (vedi spiegazione più sotto)
+2. Usare `generate-pages.ipynb` per generare i file markdown
+3. Copia-incollarli nella repository del sito (https://github.com/tilstat/tilstat.github.io)
+4. Dopo aver pushato le modifiche, il sito dovrebbe aggiornarsi automaticamente
+
+
 # Utilities per predisporre i dati di [TilStat](https://rebuglio.it/tilstat)
 
 Per contribuire, leggi la [sezione apposita](#come-contribuire).
