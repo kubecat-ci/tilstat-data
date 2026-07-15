@@ -2,7 +2,6 @@
 
 Attenzione: TilStat non è un progetto ufficiale del Politecnico di Torino.
 
-
 [INGEGNERIA AEROSPAZIALE (L-9)](/AER1T1)
 
 [INGEGNERIA PER L'AMBIENTE E IL TERRITORIO (L-7)](/AMB1T1)
@@ -20,6 +19,8 @@ Attenzione: TilStat non è un progetto ufficiale del Politecnico di Torino.
 [INGEGNERIA DEL CINEMA E DEI MEZZI DI COMUNICAZIONE (L-8)](/CIN1T3)
 
 [INGEGNERIA CIVILE (L-7)](/CIV1T1)
+
+[INGEGNERIA DEL CINEMA E DEI MEDIA DIGITALI (L-8)](/CMD1T3)
 
 [DESIGN](/DESIGN)
 
